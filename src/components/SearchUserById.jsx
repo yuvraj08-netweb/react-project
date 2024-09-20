@@ -20,12 +20,12 @@ const SearchUserById = () => {
             setBtnClicked(true);
             setError(null); // Reset error if valid user found
           } else {
-            setError("Invalid user ID. Please enter a value between 1 and 12.");
+            setError("User Not Found!");
             setBtnClicked(false); // Prevent showing the card
           }
         })
         .catch(() => {
-          setError("Invalid user ID. Please enter a value between 1 and 12.");
+          setError("User Not Found!");
           setBtnClicked(false);
         });
     }
@@ -65,7 +65,7 @@ const SearchUserById = () => {
 
         {/* Only show card if valid data is found */}
         {dataById && btnClicked && !error ? (
-         <UserCard dataById={dataById[0]}/>
+         <UserCard dataById={dataById}/>
         ) : (
           ""
         )}

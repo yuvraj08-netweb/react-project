@@ -58,7 +58,6 @@ const UpdationForm = () => {
 
   const navigation = useNavigate();
   const onSubmit = (data) => {
-    console.log(data);
     if (data) {
       const updatedData = {
         ...data,
@@ -104,7 +103,6 @@ const UpdationForm = () => {
               required
               id="outlined-required"
               label="Last Name"
-              defaultValue=""
               placeholder="Doe"
               InputLabelProps={{
                 shrink: true,
